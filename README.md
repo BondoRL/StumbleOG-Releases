@@ -1,15 +1,19 @@
 # Stumble OG
 
-[Download the Windows launcher](https://github.com/BondoRL/StumbleOG-Releases/releases/latest/download/Stumble.OG.exe) · [Play in the browser](https://stumbleog.pages.dev) · [Join Discord](https://discord.gg/nDbT5CPsNf)
+[Download the Windows launcher](https://github.com/BondoRL/StumbleOG-Releases/releases/latest/download/StumbleOGLauncher.exe) · [Play in the browser](https://stumbleog.pages.dev) · [Join Discord](https://discord.gg/nDbT5CPsNf)
 
 ## Windows 64-bit
 
-Save **Stumble.OG.exe** in a folder you can write to, then run it. The launcher installs the game in a dedicated subfolder next to itself. Allow around 2 GB of free space. The initial download is approximately 568 MB. Sign in with Discord and join the community server to play.
+Download **StumbleOGLauncher.exe**, open it and sign in with Discord. Install the game from the launcher, then press Play. Game data is stored under your Windows user account. Allow at least 2 GB of free disk space for installation and updates.
 
-Open the launcher again for future updates. It checks a signed manifest, reuses local data and downloads missing blocks. Keep the launcher and its game folder together. If an update fails, close any running game and try again.
+The launcher verifies the signed release manifest and downloads missing data blocks. Close the game before updating.
 
-## v.0.39
+## v0.39.1
 
-This first Windows release includes training, online matches, profile customization and rewards. The separate browser build supports touch controls.
+Online Matches wait for a real opponent until you cancel. The Play with Bots button and automatic bot fallback are removed. A duel starts only with exactly one remote player.
 
-This is an independent community project. The launcher verifies game data with its embedded public key. The Windows executable does not carry an Authenticode certificate.
+Controller menu navigation includes a pointer, directional selection, confirmation and scrolling. Launcher window controls are arranged as minimize, maximize and close.
+
+The Windows game was compiled and smoke-tested. A complete physical-controller test across every screen is still pending. The separate browser build has its own update schedule.
+
+This is an independent community project. The Windows executable does not carry an Authenticode certificate.
